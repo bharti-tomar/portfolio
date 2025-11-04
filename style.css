@@ -1,0 +1,32 @@
+.profile-img {
+      width: 250px;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+    .circle-btn {
+      border: 2px solid rgb(240, 235, 235);
+      border-radius: 50px;
+      padding: 10px 20px; 
+      background-color: rgb(212, 235, 159);
+      transition: 0.3s;
+    
+    }
+    .circle-btn:hover {
+      background-color: black;
+      color: white;}
+
+  a {
+  color: inherit;           /* makes link same color as normal text */
+  text-decoration: none;    /* removes underline */
+}
+
+a:hover {
+  color: #000;              /* optional: make text black on hover */
+}
+
+footer .container .mt-3 {
+  margin-top: 5px;
+  font-size: 13px;
+  
+}
